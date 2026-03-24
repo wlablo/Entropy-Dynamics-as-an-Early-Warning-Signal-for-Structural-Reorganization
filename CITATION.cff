@@ -4,6 +4,6 @@ message: "If you use this repository, please cite the accompanying manuscript."
 type: software
 authors:
   - family-names: "Blocki"
-    given-names: "Piotr"
+    given-names: "Wladyslaw"
 repository-code: "https://github.com/your-user/entropy-dynamics-repo"
 license: "MIT"
